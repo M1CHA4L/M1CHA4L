@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @M1CHA4L
 - 👀 I’m interested in RL,VLA and World Model in embodied intelligence.
-- 🌱 I’m currently learning in an international school in China
+- 🌱 I’m currently pursuing a PhD degree for Robotics.
 - 📫 How to reach me: michaelxiangxx@gmail.coom
 
 <!---
