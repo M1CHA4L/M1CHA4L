@@ -7,7 +7,7 @@ I am a researcher interested in building intelligent robotic systems that can le
 
 My current research focuses on **Human-in-the-Loop Reinforcement Learning (HITL RL)** for robotic manipulation, with a particular interest in efficient human intervention and autonomous policy improvement.
 
-- 🎓 Background in Electronics and Electrical Engineering, University of Edinburgh
+- 🎓 Background in Electronics and Electrical Engineering, University of Edinburgh. Currently pursing a PhD degree in USTC in CS department.
 - 🤖 Research interests in Embodied AI and Robot Learning
 - 🔬 Currently exploring Human-in-the-Loop Reinforcement Learning
 - 🌱 Interested in bridging learning-based algorithms and real-world robotic systems
